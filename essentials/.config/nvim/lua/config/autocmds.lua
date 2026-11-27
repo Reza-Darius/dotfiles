@@ -16,6 +16,13 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "markdown", "txt" },
+  callback = function()
+    vim.opt_local.spell = false
+  end,
+})
+
 -- disable LSP syntax coloring
 -- vim.api.nvim_create_autocmd("LspAttach", {
 --   callback = function(args)
