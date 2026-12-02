@@ -1,7 +1,7 @@
 return {
   "nvim-mini/mini.pairs",
   opts = function(_, opts)
-    -- Disable ' autopair in Rust buffers
+    -- Disable ' autopair in Rust buffers for lifetimes
     vim.api.nvim_create_autocmd("FileType", {
       pattern = "rust",
       callback = function()

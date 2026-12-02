@@ -4,8 +4,11 @@ return {
     modes = {
       char = {
         -- disables flash for f, F, t, T
-        enabled = false,
-        keys = { "f", "F", "t", "T", [";"] = ",", [","] = ";" },
+        enabled = true,
+        -- keys = { "f", "F", "t", "T", [";"] = ",", [","] = ";" },
+        highlight = {
+          backdrop = false,
+        },
       },
     },
   },
