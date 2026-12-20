@@ -87,6 +87,12 @@ return {
         hl("@lsp.type.class.c", p.blue, p.none)
         hl("@lsp.type.property.c", p.fg1, p.none)
 
+        -- Flash
+        vim.api.nvim_set_hl(0, "FlashLabel", {
+          fg = "#282828",
+          bg = "#ea6962",
+          bold = false,
+        })
       end,
     })
 

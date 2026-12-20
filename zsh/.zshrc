@@ -80,10 +80,9 @@ source $ZSH/oh-my-zsh.sh
 source <(fzf --zsh)
 
 # Overwrites to use fd
-FZF_FD_OPTS="--hidden --follow --strip-cwd-prefix --exclude '.git'"
-export FZF_DEFAULT_COMMAND="fd ${FZF_FD_OPTS}"
-export FZF_CTRL_T_COMMAND="fd ${FZF_FD_OPTS}"
-export FZF_ALT_C_COMMAND="fd --type d ${FZF_FD_OPTS}"
+export FZF_DEFAULT_COMMAND="fd --hidden --follow --strip-cwd-prefix --exclude '.git'"
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_ALT_C_COMMAND="$FZF_DEFAULT_COMMAND --type d"
 
 _fzf_compgen_path() {
   fd --hidden --follow --exclude ".git" . "$1"
