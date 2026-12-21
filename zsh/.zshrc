@@ -191,7 +191,6 @@ fi
 # For a full list of active aliases, run `alias`.
 #
 # Example aliases
-alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 # git aliases
@@ -216,7 +215,6 @@ alias hyprc="nvim ~/.config/hypr"
 
 alias zellijc="nvim ~/.config/zellij"
 alias za="zellij a"
-alias nvimo="nvim /mnt/project-drive/Obsidian Vault/"
 
 # FZF for pacman
 alias pacq="pacman -Qq | fzf --multi --preview 'pacman -Qi {1}' | xargs -ro sudo pacman -Rns"
@@ -228,7 +226,6 @@ alias pacs="pacman -Slq | fzf --multi --preview 'pacman -Si {1}' | xargs -ro sud
 
 export BAT_THEME="ansi"
 export RUST_LOG="info"
-export TERM="foot"
 
 # FZF tokyo night theme
 # export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
