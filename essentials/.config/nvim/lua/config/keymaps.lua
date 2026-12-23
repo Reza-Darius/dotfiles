@@ -60,8 +60,8 @@ vim.keymap.set({ "n", "x", "o" }, "Q", alnum_backward, { desc = "Prev alphanumer
 
 vim.keymap.set("n", "r", "cl")
 
--- make it so pasting doesnt replace the register with what we pasted over
-vim.keymap.set({ "n", "x" }, "p", "P")
+-- Preserve the register when pasting over a selection
+vim.keymap.set("x", "p", "P")
 
 -- reverse , and ;
 -- vim.keymap.set({ "n", "x", "o" }, ",", function()
