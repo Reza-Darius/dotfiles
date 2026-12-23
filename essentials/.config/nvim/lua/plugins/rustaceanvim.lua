@@ -10,6 +10,9 @@ return {
           ["rust-analyzer"] = {
             checkOnSave = true,
             check = { command = "clippy" },
+            diagnostics = {
+              disabled = { "inactive_code" },
+            },
             hover = {
               documentation = {
                 enable = true,

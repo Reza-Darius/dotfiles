@@ -23,6 +23,18 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
+-- fix timing issue for grug-far so the context menu opens correctly
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "grug-far",
+  callback = vim.schedule_wrap(function(ev)
+    require("which-key.buf").get({
+      buf = ev.buf,
+      mode = "n",
+      update = true,
+    })
+  end),
+})
+
 -- disable LSP syntax coloring
 -- vim.api.nvim_create_autocmd("LspAttach", {
 --   callback = function(args)
