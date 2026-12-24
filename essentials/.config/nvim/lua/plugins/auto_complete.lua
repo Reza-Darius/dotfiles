@@ -45,6 +45,22 @@ return {
       -- adding any nvim-cmp sources here will enable them
       -- with blink.compat
       compat = {},
+      providers = {
+        snippets = {
+          transform_items = function(_, items)
+            if vim.bo.filetype == "rust" then
+              for _, item in ipairs(items) do
+                if item.label == "modtest" and item.textEdit then
+                  local body = item.textEdit.newText:gsub("mod test {\n    #", "mod test {\n    use super::*;\n\n    #", 1)
+                  item.insertText = body
+                  item.textEdit.newText = body
+                end
+              end
+            end
+            return items
+          end,
+        },
+      },
       default = { "lsp", "path", "snippets", "buffer" },
     },
 

@@ -6,6 +6,12 @@ return {
         -- disables flash for f, F, t, T
         enabled = true,
         keys = { "f", "F", "t", "T", [";"] = ",", [","] = ";" },
+        char_actions = function()
+          return {
+            [";"] = "next",
+            [","] = "prev",
+          }
+        end,
         highlight = {
           backdrop = false,
         },
